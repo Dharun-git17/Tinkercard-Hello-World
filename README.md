@@ -79,7 +79,3 @@ void loop()
 
   seconds += 1;
 }
-
-# image
-<img width="1232" height="682" alt="image" src="https://github.com/user-attachments/assets/9eaab5e0-cb70-4af3-9fb6-cd524dfdf21a" />
-<img width="1107" height="507" alt="image" src="https://github.com/user-attachments/assets/1ba496f9-389e-402e-971c-a217703934b7" />
